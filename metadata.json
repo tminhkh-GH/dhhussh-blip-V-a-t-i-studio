@@ -1,0 +1,6 @@
+{
+  "name": "Vừa Túi Studio — Mở Shop Đẹp, Vốn Vừa Túi",
+  "description": "Tư vấn thiết kế, thi công và setup cửa hàng nhỏ tối ưu công năng, minh bạch chi phí và cân đối theo ngân sách thực tế.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

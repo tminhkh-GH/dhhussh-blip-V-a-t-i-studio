@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-unified: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --bg-espresso: #1A130F;
+    --surface-walnut: #241B15;
+    --surface-elevated: #2D221B;
+    --border-bronze: #463529;
+    --text-white: #FFFFFF;
+    --text-gold: #D4A853;
+    --accent-gold: #C5933E;
+  }
+
+  html,
+  body {
+    font-family: var(--font-unified);
+    font-size: 15px;
+    line-height: 1.6;
+    background-color: var(--bg-espresso);
+    color: var(--text-white);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display, .font-mono-num, .font-display-num {
+    font-family: var(--font-unified);
+  }
+
+  .font-mono-num,
+  .font-display-num {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Strictly 3 font sizes across the entire application */
+.type-title {
+  font-size: 36px;
+  line-height: 1.2;
+}
+
+.type-heading {
+  font-size: 22px;
+  line-height: 1.35;
+}
+
+.type-body {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
